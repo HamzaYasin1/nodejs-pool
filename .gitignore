@@ -75,5 +75,3 @@ jspm_packages
 .yarn-integrity
 
 config.json
-.gitignore
-config.bat
